@@ -1,0 +1,5 @@
+{
+  "name": "TaxMapper",
+  "description": "Extract tax information from documents and map them to tax filing fields.",
+  "requestFramePermissions": []
+}
